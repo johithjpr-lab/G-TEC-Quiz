@@ -6,7 +6,6 @@ from datetime import datetime
 import plotly.graph_objects as go
 import plotly.express as px
 import pandas as pd
-from streamlit_3d import st_3d
 import asyncio
 import websockets
 from frontend.animations import QuizAnimations
@@ -528,6 +527,7 @@ def main():
     
     # Sidebar with student info
     with st.sidebar:
+        st.image("https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/6c3cc7b5-f296-4561-a49e-7ec22092e9ce/logo-1769755039722.webp", width=150)
         st.title("🎓 Quiz Platform")
         
         if st.session_state.student_id:
@@ -558,6 +558,10 @@ def main():
         st.write("• Real-time monitoring")
     
     # Main content area
+    col1, col2, col3 = st.columns([1, 2, 1])
+    with col2:
+        st.image("https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/6c3cc7b5-f296-4561-a49e-7ec22092e9ce/logo-1769755039722.webp", width=250)
+    
     if not st.session_state.student_id:
         register_student()
     elif st.session_state.results:
