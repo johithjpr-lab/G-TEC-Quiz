@@ -1,0 +1,280 @@
+{
+  "Python Full Stack": [
+    {
+      "question_text": "What does Django use to handle URL routing?",
+      "question_type": "multiple_choice",
+      "option_a": "urls.py file",
+      "option_b": "routes.py file",
+      "option_c": "controllers.py file",
+      "option_d": "handlers.py file",
+      "correct_answer": "A",
+      "difficulty": "easy",
+      "topic": "Django"
+    },
+    {
+      "question_text": "Flask is a micro web framework written in Python.",
+      "question_type": "true_false",
+      "correct_answer": "True",
+      "difficulty": "easy",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "Explain what WSGI is in Python web development.",
+      "question_type": "short_answer",
+      "correct_answer": "Web Server Gateway Interface - a specification for web servers and application servers to communicate with web applications",
+      "difficulty": "medium",
+      "topic": "Web Development"
+    },
+    {
+      "question_text": "Which database ORM does Django use by default?",
+      "question_type": "multiple_choice",
+      "option_a": "SQLAlchemy",
+      "option_b": "Django ORM",
+      "option_c": "Peewee",
+      "option_d": "Tortoise ORM",
+      "correct_answer": "B",
+      "difficulty": "easy",
+      "topic": "Django"
+    },
+    {
+      "question_text": "What decorator is used in Flask to define a route?",
+      "question_type": "multiple_choice",
+      "option_a": "@app.url",
+      "option_b": "@app.route",
+      "option_c": "@route",
+      "option_d": "@flask.route",
+      "correct_answer": "B",
+      "difficulty": "easy",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "Which template engine is used by default in Flask?",
+      "question_type": "multiple_choice",
+      "option_a": "Mako",
+      "option_b": "Jinja2",
+      "option_c": "Django Templates",
+      "option_d": "Mustache",
+      "correct_answer": "B",
+      "difficulty": "medium",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "Which command is used to create a new Django project?",
+      "question_type": "multiple_choice",
+      "option_a": "django startproject",
+      "option_b": "django-admin startproject",
+      "option_c": "python django createproject",
+      "option_d": "django newproject",
+      "correct_answer": "B",
+      "difficulty": "easy",
+      "topic": "Django"
+    },
+    {
+      "question_text": "Which method handles POST requests in Django views?",
+      "question_type": "multiple_choice",
+      "option_a": "get()",
+      "option_b": "post()",
+      "option_c": "handle()",
+      "option_d": "request()",
+      "correct_answer": "B",
+      "difficulty": "medium",
+      "topic": "Django"
+    },
+    {
+      "question_text": "What command is used to start a Flask development server?",
+      "question_type": "multiple_choice",
+      "option_a": "python run.py",
+      "option_b": "flask run",
+      "option_c": "python flask_app.py",
+      "option_d": "flask start",
+      "correct_answer": "B",
+      "difficulty": "easy",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "What does MVC stand for in web development?",
+      "question_type": "multiple_choice",
+      "option_a": "Model-View-Controller",
+      "option_b": "Module-Variable-Component",
+      "option_c": "Master-View-Content",
+      "option_d": "Model-Visual-Controller",
+      "correct_answer": "A",
+      "difficulty": "easy",
+      "topic": "Web Development"
+    },
+    {
+      "question_text": "Which Django setting stores database connection info?",
+      "question_type": "multiple_choice",
+      "option_a": "db_config.py",
+      "option_b": "database.py",
+      "option_c": "settings.py",
+      "option_d": "config.py",
+      "correct_answer": "C",
+      "difficulty": "medium",
+      "topic": "Django"
+    },
+    {
+      "question_text": "True or False: Flask comes with a built-in ORM.",
+      "question_type": "true_false",
+      "correct_answer": "False",
+      "difficulty": "easy",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "Which command installs Django using pip?",
+      "question_type": "multiple_choice",
+      "option_a": "pip install Django",
+      "option_b": "pip install django-framework",
+      "option_c": "pip install flask-django",
+      "option_d": "pip install django-web",
+      "correct_answer": "A",
+      "difficulty": "easy",
+      "topic": "Django"
+    },
+    {
+      "question_text": "Which file contains Flask application routes?",
+      "question_type": "multiple_choice",
+      "option_a": "routes.py",
+      "option_b": "app.py",
+      "option_c": "views.py",
+      "option_d": "urls.py",
+      "correct_answer": "B",
+      "difficulty": "medium",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "What is the command to create a Django app within a project?",
+      "question_type": "multiple_choice",
+      "option_a": "django startapp appname",
+      "option_b": "django create app appname",
+      "option_c": "django-admin startapp appname",
+      "option_d": "python manage.py createapp appname",
+      "correct_answer": "C",
+      "difficulty": "medium",
+      "topic": "Django"
+    },
+    {
+      "question_text": "Which HTTP methods are supported in Flask route decorators?",
+      "question_type": "multiple_choice",
+      "option_a": "GET, POST",
+      "option_b": "GET, POST, PUT, DELETE, PATCH",
+      "option_c": "GET only",
+      "option_d": "POST only",
+      "correct_answer": "B",
+      "difficulty": "medium",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "True or False: Django ORM automatically prevents SQL injection.",
+      "question_type": "true_false",
+      "correct_answer": "True",
+      "difficulty": "medium",
+      "topic": "Django"
+    },
+    {
+      "question_text": "Which template engine does Django use by default?",
+      "question_type": "multiple_choice",
+      "option_a": "Jinja2",
+      "option_b": "Django Template Language",
+      "option_c": "Mako",
+      "option_d": "Mustache",
+      "correct_answer": "B",
+      "difficulty": "easy",
+      "topic": "Django"
+    },
+    {
+      "question_text": "What command runs Django development server?",
+      "question_type": "multiple_choice",
+      "option_a": "python manage.py runserver",
+      "option_b": "django runserver",
+      "option_c": "python startserver.py",
+      "option_d": "django-admin runserver",
+      "correct_answer": "A",
+      "difficulty": "easy",
+      "topic": "Django"
+    },
+    {
+      "question_text": "What is the purpose of Flask's `request` object?",
+      "question_type": "short_answer",
+      "correct_answer": "To access incoming request data such as form data, query parameters, and headers",
+      "difficulty": "medium",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "Which Django command applies migrations?",
+      "question_type": "multiple_choice",
+      "option_a": "python manage.py migrate",
+      "option_b": "python manage.py makemigrations",
+      "option_c": "python manage.py applymigrations",
+      "option_d": "python manage.py runmigrate",
+      "correct_answer": "A",
+      "difficulty": "medium",
+      "topic": "Django"
+    },
+    {
+      "question_text": "True or False: Flask is considered a 'micro' framework because it has no default database integration.",
+      "question_type": "true_false",
+      "correct_answer": "True",
+      "difficulty": "easy",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "Which function in Flask renders HTML templates?",
+      "question_type": "multiple_choice",
+      "option_a": "render_html()",
+      "option_b": "render_template()",
+      "option_c": "render_page()",
+      "option_d": "render_view()",
+      "correct_answer": "B",
+      "difficulty": "medium",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "Which Django field type is used for storing text longer than 255 characters?",
+      "question_type": "multiple_choice",
+      "option_a": "CharField",
+      "option_b": "TextField",
+      "option_c": "StringField",
+      "option_d": "LongTextField",
+      "correct_answer": "B",
+      "difficulty": "medium",
+      "topic": "Django"
+    },
+    {
+      "question_text": "What is the purpose of `url_for()` in Flask?",
+      "question_type": "short_answer",
+      "correct_answer": "To dynamically generate URLs for Flask routes, avoiding hard-coded paths",
+      "difficulty": "medium",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "Which Django setting enables debugging mode?",
+      "question_type": "multiple_choice",
+      "option_a": "DEBUG = True",
+      "option_b": "MODE = 'debug'",
+      "option_c": "DEV_MODE = True",
+      "option_d": "DEBUG_MODE = On",
+      "correct_answer": "A",
+      "difficulty": "easy",
+      "topic": "Django"
+    },
+    {
+      "question_text": "True or False: Flask is more lightweight and flexible than Django.",
+      "question_type": "true_false",
+      "correct_answer": "True",
+      "difficulty": "easy",
+      "topic": "Flask"
+    },
+    {
+      "question_text": "Which Django feature automatically generates admin interfaces for models?",
+      "question_type": "multiple_choice",
+      "option_a": "Admin Panel",
+      "option_b": "Django Admin",
+      "option_c": "Admin Generator",
+      "option_d": "SuperUser Tool",
+      "correct_answer": "B",
+      "difficulty": "medium",
+      "topic": "Django"
+    }
+  ]
+}

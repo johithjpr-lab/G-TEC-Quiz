@@ -1,0 +1,8 @@
+{
+  "projectId": "6c3cc7b5-f296-4561-a49e-7ec22092e9ce",
+  "createdAt": 1769753805905,
+  "startupCommands": [
+    "$env:PYTHONPATH='C:\\Users\\ANTONY JOHITH JOLES\\AppData\\Roaming\\Python\\Python310\\site-packages;.'; python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000",
+    "$env:PYTHONPATH='C:\\Users\\ANTONY JOHITH JOLES\\AppData\\Roaming\\Python\\Python310\\site-packages;.'; python -m streamlit run frontend/app.py --server.port 8501 --server.address 0.0.0.0"
+  ]
+}
