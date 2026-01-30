@@ -159,6 +159,22 @@ st.markdown("""
         width: 100%;
         margin: 20px 0;
     }
+
+    /* Style the registration submit button */
+    div[data-testid="stForm"] button[data-testid="stBaseButton-secondaryFormSubmit"] {
+        background-color: #00d2ff !important;
+        color: white !important;
+        border: none !important;
+        font-weight: bold !important;
+        transition: all 0.3s ease !important;
+        box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3) !important;
+    }
+    
+    div[data-testid="stForm"] button[data-testid="stBaseButton-secondaryFormSubmit"]:hover {
+        background-color: #00a8cc !important;
+        transform: scale(1.02) !important;
+        box-shadow: 0 6px 20px rgba(0, 210, 255, 0.5) !important;
+    }
 </style>
 
 <script>
