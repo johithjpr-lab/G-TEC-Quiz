@@ -55,29 +55,84 @@ st.markdown("""
     }
     
     /* Quiz styling */
+    .stApp {
+        background: radial-gradient(circle at center, #003B73 0%, #001A33 100%);
+        background-attachment: fixed;
+        color: white;
+    }
+
+    /* 3D Animated Background layer */
+    .stApp::before {
+        content: "";
+        position: fixed;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: 
+            radial-gradient(2px 2px at 40px 60px, #ffffff33, transparent),
+            radial-gradient(2px 2px at 150px 150px, #ffffff44, transparent),
+            radial-gradient(3px 3px at 200px 80px, #ffffff33, transparent),
+            radial-gradient(2px 2px at 300px 200px, #ffffff44, transparent),
+            radial-gradient(3px 3px at 400px 350px, #ffffff33, transparent);
+        background-size: 500px 500px;
+        animation: rotate-bg 60s linear infinite;
+        z-index: -1;
+        opacity: 0.5;
+        transform-style: preserve-3d;
+        perspective: 1000px;
+    }
+
+    @keyframes rotate-bg {
+        0% { transform: rotate(0deg) translateZ(0); }
+        50% { transform: rotate(180deg) translateZ(100px); }
+        100% { transform: rotate(360deg) translateZ(0); }
+    }
+
+    /* Sidebar styling to match theme */
+    [data-testid="stSidebar"] {
+        background-color: rgba(0, 26, 51, 0.9) !important;
+        backdrop-filter: blur(10px);
+        border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    [data-testid="stSidebar"] * {
+        color: white !important;
+    }
+
+    /* Adjust main content for readability on dark blue */
+    .stMarkdown, .stText, p, span, h1, h2, h3 {
+        color: white !important;
+    }
+
     .quiz-question {
         font-size: 1.2rem;
         font-weight: bold;
         margin-bottom: 20px;
         padding: 15px;
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background: linear-gradient(135deg, #004b93 0%, #002b5b 100%);
         color: white;
         border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        border: 1px solid rgba(255,255,255,0.1);
     }
     
     .quiz-option {
         padding: 12px;
         margin: 8px 0;
-        background: #f0f2f6;
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
         border-radius: 8px;
         cursor: pointer;
         transition: all 0.3s ease;
+        border: 1px solid rgba(255, 255, 255, 0.2);
     }
     
     .quiz-option:hover {
-        background: #667eea;
-        color: white;
+        background: rgba(255, 255, 255, 0.2);
+        color: #00d2ff;
         transform: translateX(5px);
+        border-color: #00d2ff;
     }
     
     .quiz-option.selected {
