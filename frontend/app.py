@@ -120,17 +120,17 @@ st.markdown("""
     .quiz-option {
         padding: 12px;
         margin: 8px 0;
-        background: rgba(255, 255, 255, 0.1);
+        background: rgba(173, 216, 230, 0.6);
         color: white;
         border-radius: 8px;
         cursor: pointer;
         transition: all 0.3s ease;
-        border: 1px solid rgba(255, 255, 255, 0.2);
+        border: 1px solid rgba(173, 216, 230, 1);
     }
     
     .quiz-option:hover {
-        background: rgba(255, 255, 255, 0.2);
-        color: #00d2ff;
+        background: rgba(173, 216, 230, 0.9);
+        color: #001a33;
         transform: translateX(5px);
         border-color: #00d2ff;
     }
@@ -163,7 +163,7 @@ st.markdown("""
     /* Style the registration submit button */
     div[data-testid="stForm"] button[data-testid="stBaseButton-secondaryFormSubmit"] {
         background-color: #00d2ff !important;
-        color: white !important;
+        color: blue !important;
         border: none !important;
         font-weight: bold !important;
         transition: all 0.3s ease !important;
@@ -220,7 +220,7 @@ st.markdown("""
 
 def register_student():
     """Student registration form"""
-    st.title("🎓 Quiz Platform Registration")
+    st.title("🎓G-Tec Quiz Platform Registration")
     
     with st.form("registration_form"):
         col1, col2 = st.columns(2)
@@ -235,7 +235,8 @@ def register_student():
                 ["Python Full Stack", "Java Full Stack", "MERN Stack", "MEAN Stack", 
                  "Data Analytics", "Data Science", "UI & UX", "AI", "Machine Learning", "SAP"]
             )
-            phone = st.text_input("Phone Number", placeholder="+1 (123) 456-7890")
+            phone = st.text_input("Phone Number", placeholder="+91 XXXXX XXXXX")
+        
         
         submitted = st.form_submit_button("Register & Start Quiz")
         
@@ -431,6 +432,17 @@ def display_results():
     
     st.title("📊 Quiz Results")
     
+    
+    
+    
+    
+    
+    
+    
+    
+    
+       
+    
     # Overall result with animation
     col1, col2, col3 = st.columns([1, 2, 1])
     
@@ -466,7 +478,6 @@ def display_results():
     
     # Score breakdown
     st.subheader("📈 Performance Breakdown")
-    
     col1, col2 = st.columns(2)
     
     with col1:
