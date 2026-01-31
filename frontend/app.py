@@ -432,17 +432,6 @@ def display_results():
     
     st.title("📊 Quiz Results")
     
-    
-    
-    
-    
-    
-    
-    
-    
-    
-       
-    
     # Overall result with animation
     col1, col2, col3 = st.columns([1, 2, 1])
     
@@ -478,6 +467,7 @@ def display_results():
     
     # Score breakdown
     st.subheader("📈 Performance Breakdown")
+
     col1, col2 = st.columns(2)
     
     with col1:
