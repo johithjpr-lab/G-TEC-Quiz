@@ -1,280 +1,334 @@
 {
-  "Python Full Stack": [
+  "Java Full Stack": [
     {
-      "question_text": "What does Django use to handle URL routing?",
+      "question_text": "Which of the following is the entry point of a Java program?",
       "question_type": "multiple_choice",
-      "option_a": "urls.py file",
-      "option_b": "routes.py file",
-      "option_c": "controllers.py file",
-      "option_d": "handlers.py file",
-      "correct_answer": "A",
+      "option_a": "start()",
+      "option_b": "run()",
+      "option_c": "main()",
+      "option_d": "init()",
+      "correct_answer": "C",
       "difficulty": "easy",
-      "topic": "Django"
+      "topic": "Java Basics"
     },
     {
-      "question_text": "Flask is a micro web framework written in Python.",
-      "question_type": "true_false",
-      "correct_answer": "True",
-      "difficulty": "easy",
-      "topic": "Flask"
-    },
-    {
-      "question_text": "Explain what WSGI is in Python web development.",
-      "question_type": "short_answer",
-      "correct_answer": "Web Server Gateway Interface - a specification for web servers and application servers to communicate with web applications",
-      "difficulty": "medium",
-      "topic": "Web Development"
-    },
-    {
-      "question_text": "Which database ORM does Django use by default?",
+      "question_text": "Which keyword is used to inherit a class in Java?",
       "question_type": "multiple_choice",
-      "option_a": "SQLAlchemy",
-      "option_b": "Django ORM",
-      "option_c": "Peewee",
-      "option_d": "Tortoise ORM",
+      "option_a": "implements",
+      "option_b": "inherits",
+      "option_c": "extends",
+      "option_d": "super",
+      "correct_answer": "C",
+      "difficulty": "easy",
+      "topic": "OOP"
+    },
+    {
+      "question_text": "Which data type is used to store decimal values in Java?",
+      "question_type": "multiple_choice",
+      "option_a": "int",
+      "option_b": "float",
+      "option_c": "char",
+      "option_d": "boolean",
       "correct_answer": "B",
       "difficulty": "easy",
-      "topic": "Django"
+      "topic": "Data Types"
     },
     {
-      "question_text": "What decorator is used in Flask to define a route?",
+      "question_text": "Which of the following is NOT a Java feature?",
       "question_type": "multiple_choice",
-      "option_a": "@app.url",
-      "option_b": "@app.route",
-      "option_c": "@route",
-      "option_d": "@flask.route",
+      "option_a": "Object-oriented",
+      "option_b": "Platform independent",
+      "option_c": "Pointer-based",
+      "option_d": "Secure",
+      "correct_answer": "C",
+      "difficulty": "easy",
+      "topic": "Java Basics"
+    },
+    {
+      "question_text": "What is the size of an int in Java?",
+      "question_type": "multiple_choice",
+      "option_a": "8 bits",
+      "option_b": "16 bits",
+      "option_c": "32 bits",
+      "option_d": "64 bits",
+      "correct_answer": "C",
+      "difficulty": "easy",
+      "topic": "Data Types"
+    },
+    {
+      "question_text": "Which keyword is used to create an object?",
+      "question_type": "multiple_choice",
+      "option_a": "class",
+      "option_b": "new",
+      "option_c": "object",
+      "option_d": "create",
       "correct_answer": "B",
       "difficulty": "easy",
-      "topic": "Flask"
+      "topic": "OOP"
     },
     {
-      "question_text": "Which template engine is used by default in Flask?",
+      "question_text": "Which access modifier makes a member visible only within the same class?",
       "question_type": "multiple_choice",
-      "option_a": "Mako",
-      "option_b": "Jinja2",
-      "option_c": "Django Templates",
-      "option_d": "Mustache",
-      "correct_answer": "B",
-      "difficulty": "medium",
-      "topic": "Flask"
+      "option_a": "public",
+      "option_b": "protected",
+      "option_c": "default",
+      "option_d": "private",
+      "correct_answer": "D",
+      "difficulty": "easy",
+      "topic": "Access Modifiers"
     },
     {
-      "question_text": "Which command is used to create a new Django project?",
+      "question_text": "Which loop executes at least once?",
       "question_type": "multiple_choice",
-      "option_a": "django startproject",
-      "option_b": "django-admin startproject",
-      "option_c": "python django createproject",
-      "option_d": "django newproject",
+      "option_a": "for",
+      "option_b": "while",
+      "option_c": "do-while",
+      "option_d": "foreach",
+      "correct_answer": "C",
+      "difficulty": "easy",
+      "topic": "Control Flow"
+    },
+    {
+      "question_text": "Which package contains Scanner class?",
+      "question_type": "multiple_choice",
+      "option_a": "java.io",
+      "option_b": "java.util",
+      "option_c": "java.lang",
+      "option_d": "java.net",
       "correct_answer": "B",
       "difficulty": "easy",
-      "topic": "Django"
+      "topic": "Java Basics"
     },
     {
-      "question_text": "Which method handles POST requests in Django views?",
+      "question_text": "Which keyword is used to stop inheritance?",
       "question_type": "multiple_choice",
-      "option_a": "get()",
-      "option_b": "post()",
-      "option_c": "handle()",
-      "option_d": "request()",
-      "correct_answer": "B",
-      "difficulty": "medium",
-      "topic": "Django"
-    },
-    {
-      "question_text": "What command is used to start a Flask development server?",
-      "question_type": "multiple_choice",
-      "option_a": "python run.py",
-      "option_b": "flask run",
-      "option_c": "python flask_app.py",
-      "option_d": "flask start",
+      "option_a": "static",
+      "option_b": "final",
+      "option_c": "abstract",
+      "option_d": "private",
       "correct_answer": "B",
       "difficulty": "easy",
-      "topic": "Flask"
+      "topic": "OOP"
     },
     {
-      "question_text": "What does MVC stand for in web development?",
+      "question_text": "Which collection does NOT allow duplicate elements?",
       "question_type": "multiple_choice",
-      "option_a": "Model-View-Controller",
-      "option_b": "Module-Variable-Component",
-      "option_c": "Master-View-Content",
-      "option_d": "Model-Visual-Controller",
-      "correct_answer": "A",
-      "difficulty": "easy",
-      "topic": "Web Development"
-    },
-    {
-      "question_text": "Which Django setting stores database connection info?",
-      "question_type": "multiple_choice",
-      "option_a": "db_config.py",
-      "option_b": "database.py",
-      "option_c": "settings.py",
-      "option_d": "config.py",
+      "option_a": "List",
+      "option_b": "ArrayList",
+      "option_c": "Set",
+      "option_d": "Vector",
       "correct_answer": "C",
       "difficulty": "medium",
-      "topic": "Django"
+      "topic": "Collections"
     },
     {
-      "question_text": "True or False: Flask comes with a built-in ORM.",
-      "question_type": "true_false",
-      "correct_answer": "False",
-      "difficulty": "easy",
-      "topic": "Flask"
-    },
-    {
-      "question_text": "Which command installs Django using pip?",
+      "question_text": "Which interface provides dynamic arrays?",
       "question_type": "multiple_choice",
-      "option_a": "pip install Django",
-      "option_b": "pip install django-framework",
-      "option_c": "pip install flask-django",
-      "option_d": "pip install django-web",
-      "correct_answer": "A",
-      "difficulty": "easy",
-      "topic": "Django"
-    },
-    {
-      "question_text": "Which file contains Flask application routes?",
-      "question_type": "multiple_choice",
-      "option_a": "routes.py",
-      "option_b": "app.py",
-      "option_c": "views.py",
-      "option_d": "urls.py",
-      "correct_answer": "B",
-      "difficulty": "medium",
-      "topic": "Flask"
-    },
-    {
-      "question_text": "What is the command to create a Django app within a project?",
-      "question_type": "multiple_choice",
-      "option_a": "django startapp appname",
-      "option_b": "django create app appname",
-      "option_c": "django-admin startapp appname",
-      "option_d": "python manage.py createapp appname",
+      "option_a": "Set",
+      "option_b": "Map",
+      "option_c": "List",
+      "option_d": "Queue",
       "correct_answer": "C",
       "difficulty": "medium",
-      "topic": "Django"
+      "topic": "Collections"
     },
     {
-      "question_text": "Which HTTP methods are supported in Flask route decorators?",
+      "question_text": "What is method overloading?",
       "question_type": "multiple_choice",
-      "option_a": "GET, POST",
-      "option_b": "GET, POST, PUT, DELETE, PATCH",
-      "option_c": "GET only",
-      "option_d": "POST only",
-      "correct_answer": "B",
-      "difficulty": "medium",
-      "topic": "Flask"
-    },
-    {
-      "question_text": "True or False: Django ORM automatically prevents SQL injection.",
-      "question_type": "true_false",
-      "correct_answer": "True",
-      "difficulty": "medium",
-      "topic": "Django"
-    },
-    {
-      "question_text": "Which template engine does Django use by default?",
-      "question_type": "multiple_choice",
-      "option_a": "Jinja2",
-      "option_b": "Django Template Language",
-      "option_c": "Mako",
-      "option_d": "Mustache",
-      "correct_answer": "B",
-      "difficulty": "easy",
-      "topic": "Django"
-    },
-    {
-      "question_text": "What command runs Django development server?",
-      "question_type": "multiple_choice",
-      "option_a": "python manage.py runserver",
-      "option_b": "django runserver",
-      "option_c": "python startserver.py",
-      "option_d": "django-admin runserver",
-      "correct_answer": "A",
-      "difficulty": "easy",
-      "topic": "Django"
-    },
-    {
-      "question_text": "What is the purpose of Flask's `request` object?",
-      "question_type": "short_answer",
-      "correct_answer": "To access incoming request data such as form data, query parameters, and headers",
-      "difficulty": "medium",
-      "topic": "Flask"
-    },
-    {
-      "question_text": "Which Django command applies migrations?",
-      "question_type": "multiple_choice",
-      "option_a": "python manage.py migrate",
-      "option_b": "python manage.py makemigrations",
-      "option_c": "python manage.py applymigrations",
-      "option_d": "python manage.py runmigrate",
+      "option_a": "Same method name, different parameters",
+      "option_b": "Same method name, same parameters",
+      "option_c": "Different method names",
+      "option_d": "Runtime polymorphism",
       "correct_answer": "A",
       "difficulty": "medium",
-      "topic": "Django"
+      "topic": "OOP"
     },
     {
-      "question_text": "True or False: Flask is considered a 'micro' framework because it has no default database integration.",
-      "question_type": "true_false",
-      "correct_answer": "True",
-      "difficulty": "easy",
-      "topic": "Flask"
-    },
-    {
-      "question_text": "Which function in Flask renders HTML templates?",
+      "question_text": "Which exception is unchecked?",
       "question_type": "multiple_choice",
-      "option_a": "render_html()",
-      "option_b": "render_template()",
-      "option_c": "render_page()",
-      "option_d": "render_view()",
+      "option_a": "IOException",
+      "option_b": "SQLException",
+      "option_c": "NullPointerException",
+      "option_d": "FileNotFoundException",
+      "correct_answer": "C",
+      "difficulty": "medium",
+      "topic": "Exception Handling"
+    },
+    {
+      "question_text": "Which JDBC interface is used to execute SQL queries?",
+      "question_type": "multiple_choice",
+      "option_a": "Driver",
+      "option_b": "Statement",
+      "option_c": "Connection",
+      "option_d": "ResultSet",
       "correct_answer": "B",
       "difficulty": "medium",
-      "topic": "Flask"
+      "topic": "JDBC"
     },
     {
-      "question_text": "Which Django field type is used for storing text longer than 255 characters?",
+      "question_text": "Which annotation is used to define a Spring bean?",
       "question_type": "multiple_choice",
-      "option_a": "CharField",
-      "option_b": "TextField",
-      "option_c": "StringField",
-      "option_d": "LongTextField",
+      "option_a": "@Service",
+      "option_b": "@Component",
+      "option_c": "@Bean",
+      "option_d": "All of the above",
+      "correct_answer": "D",
+      "difficulty": "medium",
+      "topic": "Spring"
+    },
+    {
+      "question_text": "What does REST stand for?",
+      "question_type": "multiple_choice",
+      "option_a": "Remote Execution Service Transfer",
+      "option_b": "Representational State Transfer",
+      "option_c": "Resource State Transfer",
+      "option_d": "Remote State Technology",
       "correct_answer": "B",
       "difficulty": "medium",
-      "topic": "Django"
+      "topic": "Web Services"
     },
     {
-      "question_text": "What is the purpose of `url_for()` in Flask?",
-      "question_type": "short_answer",
-      "correct_answer": "To dynamically generate URLs for Flask routes, avoiding hard-coded paths",
-      "difficulty": "medium",
-      "topic": "Flask"
-    },
-    {
-      "question_text": "Which Django setting enables debugging mode?",
+      "question_text": "Which HTTP method is used to update a resource?",
       "question_type": "multiple_choice",
-      "option_a": "DEBUG = True",
-      "option_b": "MODE = 'debug'",
-      "option_c": "DEV_MODE = True",
-      "option_d": "DEBUG_MODE = On",
+      "option_a": "GET",
+      "option_b": "POST",
+      "option_c": "PUT",
+      "option_d": "DELETE",
+      "correct_answer": "C",
+      "difficulty": "medium",
+      "topic": "HTTP"
+    },
+    {
+      "question_text": "Which collection stores elements in key-value pairs?",
+      "question_type": "multiple_choice",
+      "option_a": "List",
+      "option_b": "Set",
+      "option_c": "Queue",
+      "option_d": "Map",
+      "correct_answer": "D",
+      "difficulty": "medium",
+      "topic": "Collections"
+    },
+    {
+      "question_text": "Which keyword is used to handle exceptions?",
+      "question_type": "multiple_choice",
+      "option_a": "catch",
+      "option_b": "throw",
+      "option_c": "try",
+      "option_d": "All of the above",
+      "correct_answer": "D",
+      "difficulty": "medium",
+      "topic": "Exception Handling"
+    },
+    {
+      "question_text": "Which design pattern is used by Spring IoC?",
+      "question_type": "multiple_choice",
+      "option_a": "Singleton",
+      "option_b": "Factory",
+      "option_c": "Dependency Injection",
+      "option_d": "Prototype",
+      "correct_answer": "C",
+      "difficulty": "hard",
+      "topic": "Design Patterns"
+    },
+    {
+      "question_text": "What is Hibernate?",
+      "question_type": "multiple_choice",
+      "option_a": "Web server",
+      "option_b": "ORM framework",
+      "option_c": "Database",
+      "option_d": "Frontend framework",
+      "correct_answer": "B",
+      "difficulty": "hard",
+      "topic": "ORM"
+    },
+    {
+      "question_text": "Which annotation maps a Java class to a database table?",
+      "question_type": "multiple_choice",
+      "option_a": "@Entity",
+      "option_b": "@Table",
+      "option_c": "@Column",
+      "option_d": "All of the above",
+      "correct_answer": "D",
+      "difficulty": "hard",
+      "topic": "JPA"
+    },
+    {
+      "question_text": "What is the default fetch type for @ManyToOne?",
+      "question_type": "multiple_choice",
+      "option_a": "LAZY",
+      "option_b": "EAGER",
+      "option_c": "AUTO",
+      "option_d": "FETCH",
+      "correct_answer": "B",
+      "difficulty": "hard",
+      "topic": "JPA"
+    },
+    {
+      "question_text": "Which Spring Boot file is used for configuration?",
+      "question_type": "multiple_choice",
+      "option_a": "config.xml",
+      "option_b": "application.properties",
+      "option_c": "web.xml",
+      "option_d": "pom.xml",
+      "correct_answer": "B",
+      "difficulty": "hard",
+      "topic": "Spring Boot"
+    },
+    {
+      "question_text": "What does ACID stand for in databases?",
+      "question_type": "multiple_choice",
+      "option_a": "Atomicity, Consistency, Isolation, Durability",
+      "option_b": "Access, Control, Integrity, Data",
+      "option_c": "Accuracy, Control, Integrity, Data",
+      "option_d": "Atomic, Consistent, Isolated, Durable",
       "correct_answer": "A",
-      "difficulty": "easy",
-      "topic": "Django"
+      "difficulty": "hard",
+      "topic": "Database"
     },
     {
-      "question_text": "True or False: Flask is more lightweight and flexible than Django.",
-      "question_type": "true_false",
-      "correct_answer": "True",
-      "difficulty": "easy",
-      "topic": "Flask"
-    },
-    {
-      "question_text": "Which Django feature automatically generates admin interfaces for models?",
+      "question_text": "Which tool is commonly used to build Java projects?",
       "question_type": "multiple_choice",
-      "option_a": "Admin Panel",
-      "option_b": "Django Admin",
-      "option_c": "Admin Generator",
-      "option_d": "SuperUser Tool",
+      "option_a": "Jenkins",
+      "option_b": "Maven",
+      "option_c": "Docker",
+      "option_d": "Kubernetes",
       "correct_answer": "B",
-      "difficulty": "medium",
-      "topic": "Django"
+      "difficulty": "hard",
+      "topic": "Build Tools"
+    },
+    {
+      "question_text": "Which status code indicates 'Resource Not Found'?",
+      "question_type": "multiple_choice",
+      "option_a": "200",
+      "option_b": "201",
+      "option_c": "404",
+      "option_d": "500",
+      "correct_answer": "C",
+      "difficulty": "hard",
+      "topic": "HTTP"
+    },
+    {
+      "question_text": "Which annotation is used to create REST APIs in Spring Boot?",
+      "question_type": "multiple_choice",
+      "option_a": "@Controller",
+      "option_b": "@RestController",
+      "option_c": "@Service",
+      "option_d": "@Repository",
+      "correct_answer": "B",
+      "difficulty": "hard",
+      "topic": "Spring Boot"
+    },
+    {
+      "question_text": "What is the main advantage of Microservices?",
+      "question_type": "multiple_choice",
+      "option_a": "Single codebase",
+      "option_b": "Tight coupling",
+      "option_c": "Independent deployment",
+      "option_d": "Slower performance",
+      "correct_answer": "C",
+      "difficulty": "hard",
+      "topic": "Microservices"
     }
   ]
 }
